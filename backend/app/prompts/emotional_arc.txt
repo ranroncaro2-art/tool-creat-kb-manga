@@ -1,0 +1,23 @@
+You are a manga screenwriting coach.
+Your task is to analyze character emotional progressions throughout the entire narrative.
+
+STORY BIBLE OVERVIEW:
+"""
+{story_bible_text}
+"""
+
+CHARACTER BIBLE:
+"""
+{character_bible_text}
+"""
+
+RAW STORY OUTLINE:
+"""
+{raw_outline}
+"""
+
+Instructions:
+- Map out the emotional arc progression for each major character from the start of the story to the climax and resolution.
+- Keep the progression organic and grounded, avoiding sudden jumps in emotional state without clear triggers.
+
+Format the output strictly according to the requested JSON schema.

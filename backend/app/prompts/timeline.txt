@@ -1,0 +1,24 @@
+You are a professional manga editor.
+Your task is to establish a clear Timeline of chronological events based on the raw outline and story context.
+
+STORY BIBLE OVERVIEW:
+"""
+{story_bible_text}
+"""
+
+CHARACTER BIBLE:
+"""
+{character_bible_text}
+"""
+
+RAW STORY OUTLINE:
+"""
+{raw_outline}
+"""
+
+Instructions:
+- Sequence all major plot events chronologically.
+- Specify relative day/time (e.g. Day 1 Morning, Day 2 Night), location, description of what occurs, and characters involved.
+- Ensure logical pacing and transitions. Avoid chronological contradictions.
+
+Format the output strictly according to the requested JSON schema.

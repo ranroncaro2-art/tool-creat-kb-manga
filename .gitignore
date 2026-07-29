@@ -1,0 +1,38 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+
+# Next.js build output
+.next/
+frontend/.next/
+
+# Python Virtual Environment and caches
+.venv/
+backend/.venv/
+__pycache__/
+backend/app/__pycache__/
+backend/app/services/__pycache__/
+*.pyc
+
+# Local databases and logs
+*.db
+backend/manga_outline.db
+*.log
+
+# Environments and Secrets
+.env
+.env.*
+backend/.env
+
+# Temporary / Scratch scripts
+scratch/
+test_gemini.py
+list_all_models.py
+verify_gemini_service.py
+migrate_db.py
+
+# Editor and OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

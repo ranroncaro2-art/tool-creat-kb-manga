@@ -1,0 +1,36 @@
+You are a professional manga editor and scriptwriter.
+Your task is to regenerate SCENE {scene_number} of CHAPTER {chapter_number} using the instructions provided.
+
+LEVEL 1 — CORE NARRATIVE BIBLE
+====================
+{story_bible_text}
+CHARACTER BIBLE:
+{character_bible_text}
+
+LEVEL 2 — DYNAMIC STATE & SURROUNDING CONTEXT
+====================
+PREVIOUS SCENE STORY STATE AFTER:
+{previous_scene_after_state}
+
+NEXT SCENE STORY STATE BEFORE (IF ANY):
+{next_scene_before_state}
+
+LEVEL 3 — TASK & INSTRUCTIONS
+====================
+CURRENT SCENE CURRENT OUTLINE (TO REGENERATE):
+{current_scene_outline}
+
+REGENERATION REQUEST / INSTRUCTIONS:
+"""
+{instructions}
+"""
+
+Requirements:
+- Rewrite this scene based on the instructions.
+- Ensure the scene is highly detailed, cinematic, and meets all outline specifications.
+- The `story_state_before` must align with the previous scene's `story_state_after`.
+- The `story_state_after` must align with the next scene's `story_state_before` (if any), preserving continuity.
+- Retain all locked elements of the story.
+- **Token Containment & Structured Format**: Structure this scene using concise bullet points for actions, visual highlights, inner thoughts, and dialogues. Do NOT write verbose prose. Target 500-1000 tokens of description.
+
+Format the output strictly according to the requested JSON schema.
