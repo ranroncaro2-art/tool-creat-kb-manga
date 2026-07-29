@@ -462,6 +462,7 @@ export default function Dashboard() {
           throw new Error(errData.detail || "Failed to generate Story Overview. Make sure API keys are valid.");
         }
         updateStepStatus(0, "completed");
+        await selectProject(projectId!);
       }
 
       // Step 2: Characters
@@ -480,6 +481,7 @@ export default function Dashboard() {
           throw new Error(errData.detail || "Failed to generate Character Bible.");
         }
         updateStepStatus(1, "completed");
+        await selectProject(projectId!);
       }
 
       // Step 3: Relationships
@@ -498,6 +500,7 @@ export default function Dashboard() {
           throw new Error(errData.detail || "Failed to generate Relationship Map.");
         }
         updateStepStatus(2, "completed");
+        await selectProject(projectId!);
       }
 
       // Step 4: Timeline
@@ -516,6 +519,7 @@ export default function Dashboard() {
           throw new Error(errData.detail || "Failed to generate Timeline.");
         }
         updateStepStatus(3, "completed");
+        await selectProject(projectId!);
       }
 
       // Step 5: Emotional Arcs
@@ -534,6 +538,7 @@ export default function Dashboard() {
           throw new Error(errData.detail || "Failed to generate Emotional Arcs.");
         }
         updateStepStatus(4, "completed");
+        await selectProject(projectId!);
       }
 
       // Step 6+: Generate Chapters
@@ -563,6 +568,7 @@ export default function Dashboard() {
           throw new Error(errData.detail || `Failed to generate Chapter ${chap.chapter_number}`);
         }
         updateStepStatus(stepIdx, "completed");
+        await selectProject(projectId!);
       }
 
       // Finish pipeline
